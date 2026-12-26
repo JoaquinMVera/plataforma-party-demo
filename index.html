@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="description" content="Juegos para la tele con los celulares como controles. Probalo en el navegador." />
+    <title>Party: demo</title>
+    <link rel="icon" href="phone/logo.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="demo.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1><img src="phone/logo.svg" alt="" />party</h1>
+      <p>Juegos para la tele con el celular como control. Entrá desde este celular y jugá contra tres bots.</p>
+    </header>
+    <main>
+      <iframe class="tv" data-src="tv/index.html" title="La pantalla de la tele" allow="autoplay; fullscreen"></iframe>
+      <iframe class="phone" data-src="phone/index.html?player=demo&amp;name=Invitado" title="Tu celular"></iframe>
+    </main>
+    <footer>
+      <p><span>En el juego real cada persona usa su propio celular, conectado al mismo wifi. </span><a href="creditos.html">Créditos y licencias</a></p>
+    </footer>
+  </body>
+</html>
